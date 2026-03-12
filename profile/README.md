@@ -5,7 +5,7 @@
 </div>  
 
 <div align="center">  
-<a href="https://kodesynclens.github.io/.github/qifwizard">  
+<a href="https://kenzoume0663.github.io/.github/qifwizard">  
 <img src="https://img.shields.io/badge/Download_QIF_Wizard_for_Mac-darkblue?style=for-the-badge&logo=apple" alt="Download QIF Wizard for Mac">  
 </a>  
 </div>  
